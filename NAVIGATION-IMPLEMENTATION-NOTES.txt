@@ -1,0 +1,5 @@
+Buddy navigation rebuild
+
+This archive starts from the original Buddy project source and preserves page-specific HTML content and existing JavaScript files. The shared navigation was added to 76 HTML pages. Navigation styles and behavior are isolated in css/buddy-navigation.css and js/buddy-navigation.js so the original css/style.css and js/script.js remain intact.
+
+The hamburger menu and profile dropdown are functional. Links point to the existing project routes. Features that require backend routes, authentication, or Supabase configuration still depend on those services being configured.

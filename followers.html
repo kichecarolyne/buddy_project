@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Followers | Buddy</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/buddy-navigation.css">
+  <link rel="stylesheet" href="/css/profile.css">
+</head>
+<body data-connections-kind="followers">
+  <header class="buddy-topbar" role="banner">
+    <a class="buddy-brand" href="/index.html" aria-label="Buddy home"><span class="buddy-mark" aria-hidden="true">♥</span><span>Buddy</span></a>
+    <nav class="buddy-primary" aria-label="Primary navigation">
+      <a href="/index.html">⌂ Home</a>
+      <a href="/search.html">⌕ Explore</a>
+      <a href="/profile.html" id="connectionsProfileLink">My profile</a>
+    </nav>
+  </header>
+  <main class="container">
+    <a id="backToProfile" href="/profile.html">← Back to profile</a>
+    <h1 class="page-title" id="connectionsTitle">Followers</h1>
+    <p class="sub" id="connectionsSubtitle">Members who follow this profile.</p>
+    <section class="card">
+      <div id="connectionsList" class="connection-list" aria-live="polite"></div>
+      <p id="connectionsStatus" class="muted" role="status">Loading followers…</p>
+      <button id="loadMoreConnections" class="btn secondary" type="button" hidden>Load more</button>
+    </section>
+    <a id="otherConnectionsLink" href="/following.html">View following</a>
+  </main>
+  <footer>© <span data-year></span> Buddy · Challenge. Participate. Earn.</footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="/js/supabase.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/script.js"></script>
+  <script src="/js/connections.js"></script>
+</body>
+</html>
