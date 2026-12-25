@@ -1,0 +1,6 @@
+-- Create private/public buckets in Supabase Storage dashboard as appropriate:
+-- buddy-post-media, buddy-challenge-submissions, buddy-community-media, buddy-business-media.
+-- Do not make challenge submissions public by default.
+-- Configure authenticated upload policies with folder ownership checks.
+-- Challenge videos should be published only after moderator approval and member consent.
+-- Business promotion media should be tied to an owned draft and verified campaign.

@@ -1,0 +1,2 @@
+-- Add updated_at triggers and audit events after confirming table conventions.
+-- Avoid adding triggers that conflict with existing project functions.

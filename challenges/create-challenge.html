@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Create a Challenge | Buddy</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="/css/buddy-navigation.css">
+</head>
+<body data-auth="required">
+  <header class="buddy-topbar" role="banner">
+    <a class="buddy-brand" href="/index.html" aria-label="Buddy home"><span class="buddy-mark" aria-hidden="true">♥</span><span>Buddy</span></a>
+    <nav class="buddy-primary" aria-label="Challenge navigation">
+      <a href="/challenges/my-challenges.html">Challenges</a>
+      <a href="/challenges/leaderboard.html">Leaderboard</a>
+    </nav>
+  </header>
+  <main class="container" data-challenge-page="create">
+    <a href="/challenges/my-challenges.html">← Challenges</a>
+    <h1 id="challengeFormTitle" class="page-title">Create a challenge</h1>
+    <p id="challengeFormIntro" class="sub">Submit a draft for review. It will not be visible to participants until a trusted reviewer publishes it.</p>
+    <section class="card">
+      <form id="createChallengeForm">
+        <div class="field">
+          <label for="newChallengeTitle">Challenge title</label>
+          <input id="newChallengeTitle" maxlength="120" required>
+        </div>
+        <div class="field">
+          <label for="newChallengeDescription">Description and rules</label>
+          <textarea id="newChallengeDescription" maxlength="3000" required></textarea>
+        </div>
+        <div class="field">
+          <label for="newChallengeStarts">Start date (optional)</label>
+          <input id="newChallengeStarts" type="datetime-local">
+        </div>
+        <div class="field">
+          <label for="newChallengeEnds">End date (optional)</label>
+          <input id="newChallengeEnds" type="datetime-local">
+        </div>
+        <section class="card" aria-labelledby="rewardProposalHeading">
+          <h2 id="rewardProposalHeading">Reward proposal</h2>
+          <div class="field">
+            <label for="proposedRewardCoins">Proposed Buddy coins (required)</label>
+            <input id="proposedRewardCoins" type="number" min="0" step="1" placeholder="Enter 0 if no reward is proposed" required>
+            <p class="muted">Suggest 0 if no coin reward is needed. A trusted reviewer must approve the proposal; this does not award coins.</p>
+          </div>
+        </section>
+        <p class="notice">Your draft is saved separately from any approved reward. Only a trusted reviewer can publish it or set the actual reward.</p>
+        <button class="btn" type="submit">Submit challenge draft</button>
+        <a id="cancelChallengeEdit" class="btn secondary" href="/challenges/my-challenges.html" hidden>Cancel edit</a>
+        <p id="createChallengeStatus" class="muted" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer>© <span data-year></span> Buddy · Challenge. Participate. Earn.</footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/supabase.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/guest-access.js"></script>
+  <script src="../js/auth-guard.js"></script>
+  <script src="../js/challenges.js"></script>
+  <script src="/js/buddy-navigation.js"></script>
+</body>
+</html>
